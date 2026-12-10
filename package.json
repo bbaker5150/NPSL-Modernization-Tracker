@@ -24,6 +24,11 @@
     "jsdom": "25.0.1",
     "playwright": "1.64.1",
     "vite": "^6.4.5",
-    "vitest": "4.1.8"
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "unzipper": "^0.12.5",
+    "uuid": "^11.1.1",
+    "glob": "^14.0.9"
   }
 }
